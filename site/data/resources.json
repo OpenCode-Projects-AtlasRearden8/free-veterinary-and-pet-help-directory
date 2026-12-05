@@ -1,0 +1,537 @@
+{
+  "lastReviewed": "2026-12-04",
+  "disclaimer": "Programs, phone numbers, and eligibility rules change often. Confirm every detail with the organization before you apply or travel. This directory is general information, not veterinary or legal advice.",
+  "categories": [
+    {
+      "id": "emergency-funds",
+      "label": "Emergency funds",
+      "blurb": "Grants and charitable funds that may help with an urgent veterinary bill."
+    },
+    {
+      "id": "nonprofit-clinics",
+      "label": "Nonprofit clinics",
+      "blurb": "Community clinics, shelter clinics, and directories for lower-cost care."
+    },
+    {
+      "id": "pet-food-pantries",
+      "label": "Pet food pantries",
+      "blurb": "Food-bank finders, senior pet programs, and local pantry referrals."
+    },
+    {
+      "id": "spay-neuter",
+      "label": "Spay/neuter vouchers",
+      "blurb": "Low-cost surgery programs, voucher help, and community-cat resources."
+    },
+    {
+      "id": "vaccine-events",
+      "label": "Vaccine events",
+      "blurb": "Low-cost vaccine clinics and pop-up events that do not require a full exam."
+    }
+  ],
+  "resources": [
+    {
+      "id": "redrover-relief",
+      "name": "RedRover Relief",
+      "category": "emergency-funds",
+      "region": "United States",
+      "website": "https://redrover.org/relief/",
+      "services": [
+        "Urgent veterinary care grants",
+        "Safe housing help for pets of domestic-violence survivors",
+        "Referral list of other animal welfare funds"
+      ],
+      "eligibility": "Pet owners with limited income and a pet facing an urgent, treatable condition. Applications are usually started by the treating veterinarian, so ask the clinic first.",
+      "application": [
+        "Call your veterinary clinic and ask whether it works with RedRover Relief.",
+        "Ask the clinic to submit the application with a treatment estimate and proof of income.",
+        "Keep your phone handy and respond quickly to follow-up questions.",
+        "Ask the clinic for a payment plan while the application is reviewed."
+      ],
+      "notes": "RedRover does not pay owners directly. Grant decisions and timing are controlled by the organization.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "the-pet-fund",
+      "name": "The Pet Fund",
+      "category": "emergency-funds",
+      "region": "United States",
+      "website": "https://thepetfund.com/",
+      "services": [
+        "Financial assistance for necessary veterinary care",
+        "Help for non-basic care such as surgery or specialist treatment",
+        "Guidance on building a care budget"
+      ],
+      "eligibility": "Low-income owners of companion animals. Care must be necessary but is generally not for routine vaccines or basic wellness. The fund reviews each case and may ask for a veterinarian's confirmation.",
+      "application": [
+        "Read the current eligibility page before you start.",
+        "Gather your veterinary estimate, proof of income, and a short description of the need.",
+        "Submit the online application and save the confirmation.",
+        "Tell your veterinarian that you have applied so the clinic can respond to verification requests."
+      ],
+      "notes": "Demand is high. Apply as soon as you have a written estimate, and ask your clinic about a hold or payment plan.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "brown-dog-foundation",
+      "name": "Brown Dog Foundation",
+      "category": "emergency-funds",
+      "region": "United States",
+      "website": "https://browndogfoundation.org/",
+      "services": [
+        "Grants toward life-saving treatment",
+        "Help with surgery, medication, and some ongoing care",
+        "Case-by-case review with the veterinary team"
+      ],
+      "eligibility": "Owners who can document financial need and have a pet with a treatable condition. A written treatment plan and estimate are normally required.",
+      "application": [
+        "Ask your veterinarian for a written treatment plan and itemized estimate.",
+        "Collect recent proof of income and any records that show the pet's condition.",
+        "Complete the application on the foundation website.",
+        "Follow up with the foundation and your clinic if you do not hear back within the stated window."
+      ],
+      "notes": "The foundation may pay the clinic directly. Ask about that before you promise payment.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "frankies-friends",
+      "name": "Frankie's Friends",
+      "category": "emergency-funds",
+      "region": "United States",
+      "website": "https://frankiesfriends.org/",
+      "services": [
+        "Emergency and critical-care grants",
+        "Help for pets treated at participating veterinary hospitals",
+        "Family support resources during treatment"
+      ],
+      "eligibility": "Owners with financial need whose pet needs emergency or critical care at a participating hospital. The hospital usually helps start the request.",
+      "application": [
+        "Ask the emergency hospital whether it participates in Frankie's Friends.",
+        "Request a social-worker or case-manager review if one is available.",
+        "Provide the hospital with income information and the treatment estimate.",
+        "Ask what happens if the grant is smaller than the bill."
+      ],
+      "notes": "This is not a guarantee of payment. Hospitals and available funds vary by location and date.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "mosby-foundation",
+      "name": "The Mosby Foundation",
+      "category": "emergency-funds",
+      "region": "United States",
+      "website": "https://themosbyfoundation.org/",
+      "services": [
+        "Grants for sick or injured dogs",
+        "Help with emergency treatment costs",
+        "Review based on veterinary documentation"
+      ],
+      "eligibility": "Dog owners with demonstrated financial need and a veterinarian-confirmed treatment plan. The foundation focuses on dogs.",
+      "application": [
+        "Get an itemized estimate from your veterinarian.",
+        "Prepare proof of income and a short summary of the situation.",
+        "Submit the online application during an open period.",
+        "Ask your clinic to respond promptly to verification calls."
+      ],
+      "notes": "Application windows and funding levels change. Check the website before paying a deposit you cannot recover.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "shakespeare-animal-fund",
+      "name": "Shakespeare Animal Fund",
+      "category": "emergency-funds",
+      "region": "Northern Nevada and Alachua County, Florida",
+      "website": "https://www.shakespeareanimalfund.org/",
+      "services": [
+        "Small grants for emergency veterinary care",
+        "Priority help for seniors, disabled people, veterans, and low-income households",
+        "Pays the treating veterinarian directly"
+      ],
+      "eligibility": "Residents of Northern Nevada's 13 counties (excluding Clark, Lincoln, and Esmeralda) or Alachua County, Florida. Households must be at or below current poverty guidelines, with priority for seniors, disabled people, and veterans.",
+      "application": [
+        "Call the crisis hotline listed on the website or email the help address shown there.",
+        "Explain the emergency, household size, total monthly income, and estimated veterinary cost.",
+        "Choose a veterinarian after the coordinator confirms eligibility.",
+        "Ask the clinic to send the estimate; the fund pays the veterinarian directly."
+      ],
+      "notes": "This is a regional fund. It does not cover routine treatment, vaccines, or spay/neuter. If you live outside the service area, use the national funds and local shelter referrals.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "aspca-community-clinics",
+      "name": "ASPCA Community Veterinary Clinics",
+      "category": "nonprofit-clinics",
+      "region": "Select U.S. cities",
+      "website": "https://www.aspca.org/",
+      "services": [
+        "Low-cost community veterinary care in select locations",
+        "Preventive care and some urgent care",
+        "Referrals to local assistance programs"
+      ],
+      "eligibility": "Varies by clinic and city. Some locations serve specific ZIP codes or income levels. Check the current location list before calling.",
+      "application": [
+        "Open the ASPCA website and search for community veterinary clinics.",
+        "Choose the closest location and read its service list and eligibility rules.",
+        "Call the clinic to confirm prices, hours, and whether appointments are required.",
+        "Bring proof of address and income if the clinic asks for it."
+      ],
+      "notes": "ASPCA programs are not available in every city. Use the clinic finder on the site or call your local shelter for alternatives.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "face-low-cost-clinic",
+      "name": "FACE Low-Cost Animal Clinic",
+      "category": "nonprofit-clinics",
+      "region": "Indianapolis, Indiana",
+      "website": "https://faceanimalclinic.org/",
+      "services": [
+        "Low-cost spay and neuter surgery",
+        "Vaccines and basic wellness care",
+        "Financial assistance screening for qualifying households"
+      ],
+      "eligibility": "FACE serves the Indianapolis area with flat low-cost pricing. A donor-supported Spay It Forward Fund may discount spay/neuter and vaccine services, with no proof of income required. Ask when you book.",
+      "application": [
+        "Check the website for current services, prices, and hours.",
+        "Call to ask which programs you qualify for and what to bring.",
+        "Book the earliest available appointment and ask about cancellation lists.",
+        "Bring ID, any pet records you have, and a payment method for the quoted total."
+      ],
+      "notes": "This is a strong local example for Central Indiana. If you are elsewhere, search for a nonprofit spay/neuter clinic in your county.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "indyhumane",
+      "name": "IndyHumane",
+      "category": "nonprofit-clinics",
+      "region": "Indianapolis, Indiana",
+      "website": "https://indyhumane.org/",
+      "services": [
+        "Shelter and community veterinary services",
+        "Vaccine and wellness clinics",
+        "Pet food pantry and rehoming support when available"
+      ],
+      "eligibility": "Program eligibility varies by service. Some clinics are open to the public; pantry and assistance programs may require an application.",
+      "application": [
+        "Visit the website and choose the clinic or community-resources page.",
+        "Call to confirm the next clinic date and whether appointments are needed.",
+        "Ask what records and payment methods to bring.",
+        "If you need food or rehoming help, ask for the community support desk."
+      ],
+      "notes": "Shelter programs change with funding and capacity. A phone call is the fastest way to confirm today's options.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "best-friends-community",
+      "name": "Best Friends Animal Society",
+      "category": "nonprofit-clinics",
+      "region": "United States",
+      "website": "https://bestfriends.org/",
+      "services": [
+        "Community animal-support programs",
+        "Low-cost clinic locations in some cities",
+        "Spay/neuter and adoption resources"
+      ],
+      "eligibility": "Varies by city and program. Some clinics serve specific neighborhoods or partner shelters.",
+      "application": [
+        "Use the website to find a Best Friends location or partner near you.",
+        "Call the local program and ask which services are open to the public.",
+        "Confirm prices and whether income documentation is required.",
+        "Ask for a referral if the local program cannot help."
+      ],
+      "notes": "Best Friends works through local partners. The national website is a starting point, not a single clinic.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "humane-society-affording-pet",
+      "name": "Humane Society: Affording Your Pet",
+      "category": "nonprofit-clinics",
+      "region": "United States",
+      "website": "https://www.humanesociety.org/resources/are-you-having-trouble-affording-your-pet",
+      "services": [
+        "National guide to low-cost care",
+        "Food and supply assistance tips",
+        "Links to local shelters and programs"
+      ],
+      "eligibility": "No application. The page is an information hub for anyone who needs help affording a pet.",
+      "application": [
+        "Read the guide and note the program types that fit your situation.",
+        "Use the shelter finder to locate a local organization.",
+        "Call two or three local groups and ask what they currently offer.",
+        "Write down the date, name, and next step for each call."
+      ],
+      "notes": "This is a guide, not a fund. It is most useful for finding local options you can call today.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "feeding-america",
+      "name": "Feeding America Food Bank Finder",
+      "category": "pet-food-pantries",
+      "region": "United States",
+      "website": "https://www.feedingamerica.org/find-your-local-foodbank",
+      "services": [
+        "Food-bank finder by ZIP code",
+        "Referrals to local pantries",
+        "Some member pantries distribute pet food"
+      ],
+      "eligibility": "Varies by pantry. Many ask for a ZIP code or proof of residence; some do not require income documentation for pet food.",
+      "application": [
+        "Enter your ZIP code in the food-bank finder.",
+        "Call the nearest food bank and ask whether it distributes pet food.",
+        "Ask which pantry sites carry pet food and what hours they operate.",
+        "Bring a bag or box and a copy of your address information if requested."
+      ],
+      "notes": "Pet food is not guaranteed at every pantry. Call before traveling, especially if you need a special diet.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "meals-on-wheels-pets",
+      "name": "Meals on Wheels America: Pet Support",
+      "category": "pet-food-pantries",
+      "region": "United States",
+      "website": "https://www.mealsonwheelsamerica.org/",
+      "services": [
+        "Local meal programs that sometimes include pet food",
+        "Support for homebound older adults",
+        "Referrals to area agencies on aging"
+      ],
+      "eligibility": "Usually for homebound older adults or people with disabilities who qualify for a local meal program. Pet food availability depends on the local agency.",
+      "application": [
+        "Use the website to find your local Meals on Wheels program.",
+        "Call and ask whether the program offers pet food or pet supplies.",
+        "If not, ask for a referral to a local pet pantry or area agency on aging.",
+        "Keep a note of the case manager's name and the next delivery date."
+      ],
+      "notes": "Pet support is not universal. This is a good option for an older neighbor who already receives home-delivered meals.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "211-referral",
+      "name": "211 Community Referral Line",
+      "category": "pet-food-pantries",
+      "region": "United States and parts of Canada",
+      "website": "https://www.211.org/",
+      "services": [
+        "Local referrals for food, housing, and utilities",
+        "Some regions track pet food pantries",
+        "Crisis and financial-assistance navigation"
+      ],
+      "eligibility": "Open to anyone in a covered service area. Call 211 or use the online directory.",
+      "application": [
+        "Call 211 or open the online directory for your area.",
+        "Say clearly: \"I need help finding a pet food pantry near me.\"",
+        "Ask for the pantry's hours, eligibility rules, and phone number.",
+        "Ask whether the referral line knows of any pet-bill assistance programs."
+      ],
+      "notes": "211 is a referral service, not a fund. Availability of pet-specific information varies by region.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "local-animal-shelter-pantry",
+      "name": "Local Animal Shelter Pet Pantry",
+      "category": "pet-food-pantries",
+      "region": "Your local community",
+      "website": "https://www.humanesociety.org/resources/are-you-having-trouble-affording-your-pet",
+      "services": [
+        "Pet food distribution at some shelters",
+        "Temporary supply help during hardship",
+        "Referrals to low-cost clinics and rehoming help"
+      ],
+      "eligibility": "Varies by shelter. Some require an application or proof of address; others distribute while supplies last.",
+      "application": [
+        "Search for your city or county animal shelter.",
+        "Call and ask whether it runs a pet food pantry.",
+        "Ask for the distribution schedule and any documents required.",
+        "If the shelter cannot help, ask which community group it recommends."
+      ],
+      "notes": "Use the Humane Society guide as a starting point, then call your local shelter directly. Local details change fastest.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "aspca-spay-neuter",
+      "name": "ASPCA Spay/Neuter Resources",
+      "category": "spay-neuter",
+      "region": "United States",
+      "website": "https://www.aspca.org/",
+      "services": [
+        "Spay/neuter information and referrals",
+        "Low-cost program guidance",
+        "Community cat resources"
+      ],
+      "eligibility": "No single eligibility rule. Programs are run by local partners and clinics, so check each referral.",
+      "application": [
+        "Open the ASPCA website and search for spay/neuter resources.",
+        "Read the local program guidance and note the clinic finder.",
+        "Call a nearby clinic and ask about voucher acceptance.",
+        "Confirm the total price, including pain medication and e-collar."
+      ],
+      "notes": "The ASPCA is a national organization, but surgery is performed by local providers. Availability varies widely.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "humane-society-spay-neuter",
+      "name": "Humane Society: Spay/Neuter Your Pet",
+      "category": "spay-neuter",
+      "region": "United States",
+      "website": "https://www.humanesociety.org/resources/why-you-should-spay-or-neuter-your-pet",
+      "services": [
+        "Plain-English spay/neuter guide",
+        "Low-cost clinic search tips",
+        "Voucher and community-program explanations"
+      ],
+      "eligibility": "No application. The page is educational and points to local resources.",
+      "application": [
+        "Read the guide to understand what the surgery includes.",
+        "Use the search tips to find a nonprofit or municipal clinic.",
+        "Call and ask whether income-based vouchers are available.",
+        "Book the appointment and ask about post-surgery instructions."
+      ],
+      "notes": "This is a guide, not a voucher. Use it to ask better questions when you call local clinics.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "face-spay-neuter",
+      "name": "FACE Spay/Neuter Program",
+      "category": "spay-neuter",
+      "region": "Indianapolis, Indiana",
+      "website": "https://faceanimalclinic.org/",
+      "services": [
+        "Low-cost spay/neuter surgery",
+        "Vaccines at the time of surgery",
+        "Income-based assistance screening"
+      ],
+      "eligibility": "Low-income households in the Indianapolis area. FACE uses flat low-cost pricing, and a donor-supported Spay It Forward Fund may offer additional discounts. Ask the clinic what is available.",
+      "application": [
+        "Visit the clinic website for current pricing and requirements.",
+        "Call to ask which program fits your household and what the total will be.",
+        "Schedule the surgery and ask about food, water, and arrival instructions.",
+        "Arrange safe transport and a quiet recovery space at home."
+      ],
+      "notes": "Prices and discount availability change. Confirm the total cost before the appointment.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "alley-cat-allies",
+      "name": "Alley Cat Allies",
+      "category": "spay-neuter",
+      "region": "United States",
+      "website": "https://www.alleycat.org/",
+      "services": [
+        "Community cat and TNR guidance",
+        "Low-cost spay/neuter referrals",
+        "Trap-neuter-return education"
+      ],
+      "eligibility": "Focuses on community cats and caregivers. Local clinic rules vary.",
+      "application": [
+        "Read the TNR basics before you trap or transport a cat.",
+        "Use the resource directory to find a local clinic or caregiver group.",
+        "Call the clinic and ask about community-cat pricing and appointment rules.",
+        "Ask whether the clinic provides traps or trap loans."
+      ],
+      "notes": "Community-cat programs are different from owned-pet programs. Say that you are caring for a community cat when you call.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "petsmart-charities-spay",
+      "name": "PetSmart Charities Spay/Neuter Grants",
+      "category": "spay-neuter",
+      "region": "United States",
+      "website": "https://petsmartcharities.org/",
+      "services": [
+        "Funding for local spay/neuter programs",
+        "Referrals to participating clinics",
+        "Community cat and access-to-care initiatives"
+      ],
+      "eligibility": "Grants go to organizations, not directly to pet owners. Ask a local clinic whether it receives this funding.",
+      "application": [
+        "Open the website and look for the clinic or grant partner directory.",
+        "Call a nearby participating clinic and ask about reduced-fee surgery.",
+        "Ask whether the clinic has a waitlist or voucher program.",
+        "Confirm what is included in the quoted price."
+      ],
+      "notes": "You cannot apply for this grant as an individual. Use it to find clinics that already have support.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "vip-petcare",
+      "name": "VIP Petcare / PetVet Clinics",
+      "category": "vaccine-events",
+      "region": "United States",
+      "website": "https://www.vippetcare.com/",
+      "services": [
+        "Low-cost vaccine clinics at pet stores",
+        "Walk-in vaccine and microchip events",
+        "Preventive-care packages"
+      ],
+      "eligibility": "Open to the public at participating locations. Some services have age or health restrictions; call ahead.",
+      "application": [
+        "Use the location finder to find a nearby clinic.",
+        "Check the event schedule and arrive during posted hours.",
+        "Bring prior vaccine records if you have them.",
+        "Ask the clinic to email or print a record you can keep."
+      ],
+      "notes": "These clinics focus on preventive care, not emergency treatment. They are not a substitute for a full veterinary exam.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "petco-love-events",
+      "name": "Petco Love Vaccine Events",
+      "category": "vaccine-events",
+      "region": "United States",
+      "website": "https://petcolove.org/",
+      "services": [
+        "Free and low-cost vaccine events",
+        "Microchipping and pet identification",
+        "Local shelter partnerships"
+      ],
+      "eligibility": "Varies by event and host shelter. Some events are first-come, first-served.",
+      "application": [
+        "Check the website and local shelter social pages for upcoming events.",
+        "Call the host organization to confirm dates, vaccines offered, and cost.",
+        "Arrive early and bring any previous records.",
+        "Ask for a written record before you leave."
+      ],
+      "notes": "Event schedules change quickly. Confirm with the host the same week you plan to go.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "indyhumane-vaccine-clinic",
+      "name": "IndyHumane Vaccine Clinic",
+      "category": "vaccine-events",
+      "region": "Indianapolis, Indiana",
+      "website": "https://indyhumane.org/",
+      "services": [
+        "Low-cost vaccine clinic",
+        "Microchipping and basic preventive care",
+        "Pet food pantry referrals when available"
+      ],
+      "eligibility": "Open to the public for many clinic services. Prices and appointment rules vary; check the current schedule.",
+      "application": [
+        "Visit the clinic page for the next vaccine event date.",
+        "Call to confirm which vaccines are available and the cost.",
+        "Bring your pet's prior records and a secure carrier or leash.",
+        "Ask for a printed or emailed vaccine certificate."
+      ],
+      "notes": "Vaccine clinics can fill up. Call before you travel and ask whether walk-ins are accepted.",
+      "lastReviewed": "2026-12-04"
+    },
+    {
+      "id": "local-health-department-vaccine",
+      "name": "Local Health Department and Animal Control",
+      "category": "vaccine-events",
+      "region": "Your local community",
+      "website": "https://www.211.org/",
+      "services": [
+        "Rabies and vaccine event announcements",
+        "Low-cost clinic referrals",
+        "Local pet-law and licensing information"
+      ],
+      "eligibility": "Varies by county. Some rabies clinics are open to all residents; others require local residency.",
+      "application": [
+        "Search for your county health department and animal control office.",
+        "Call and ask about upcoming rabies or low-cost vaccine clinics.",
+        "Confirm residency requirements and payment methods.",
+        "Ask whether the clinic provides a tag or certificate the same day."
+      ],
+      "notes": "Rabies requirements are set locally. Ask the health department what your community requires.",
+      "lastReviewed": "2026-12-04"
+    }
+  ]
+}

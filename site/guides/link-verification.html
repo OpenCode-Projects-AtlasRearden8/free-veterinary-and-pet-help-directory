@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Link Verification Routine | Free Pet Help Directory</title>
+  <meta name="description" content="How to keep the directory accurate with offline tests, an optional online check, and a realistic monthly review schedule.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="guide-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span>Free Pet Help Directory</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../directory.html">Directory</a>
+        <a href="../guides.html">Guides</a>
+        <a href="../checklist.html">Checklist</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="guide">
+<h1>Link Verification Routine</h1>
+<p>A directory is only useful if the links work and the details are still true. This routine keeps the freebies directory honest without pretending that a script can replace a phone call. It has two layers: an offline structural check that runs with the automated tests, and an optional online check that visits external websites.</p>
+<h2>What the routine checks</h2>
+<p>The offline check verifies that:</p>
+<ul><li>Every local link in the Markdown guides points to a file that exists.</li><li>Every local link and asset in the generated HTML site points to a file that exists.</li><li>Every resource entry has an id, name, category, region, website, services, eligibility, application steps, notes, and a review date.</li><li>Every resource category in the data file matches a category definition.</li><li>Every website starts with <code>https://</code>.</li><li>Resource ids are unique.</li><li>The printable checklist and guide pages were generated.</li><li>No unfinished development markers or placeholder text remain in the published content.</li></ul>
+<p>The online check is separate because it needs network access. It sends a request to each external website and reports the status. Some sites block automated requests even when they work in a browser, so a failed online check is a prompt to look manually, not proof that the link is dead.</p>
+<h2>Run the checks</h2>
+<p>From the project root, run:</p>
+<pre><code class="language-bash">npm test</code></pre>
+<p>This builds the static site and runs the offline test suite. It does not need the internet. If it fails, read the first failure carefully; the tests name the file or entry that needs attention.</p>
+<p>To run the structural link check by itself:</p>
+<pre><code class="language-bash">npm run verify:links</code></pre>
+<p>To add the online website check:</p>
+<pre><code class="language-bash">npm run verify:links -- --online</code></pre>
+<p>The online check uses a short timeout and follows redirects. It reports each URL as OK, redirected, blocked, or failed. Treat blocked and failed results as manual-review items.</p>
+<h2>The manual part</h2>
+<p>A script cannot tell you whether a clinic still accepts a voucher, whether a pantry moved, or whether a fund paused applications. Once a month, or before publishing a new version, spot-check a sample of entries by phone or by reading the organization's current page. Use this sequence:</p>
+<ol><li>Open the organization's website.</li><li>Confirm the program still exists and is accepting inquiries.</li><li>Check the region and eligibility language.</li><li>Confirm the application steps and any required documents.</li><li>Call the main phone number if the website is unclear.</li><li>Update the entry's <code>lastReviewed</code> date.</li><li>If the program has closed, remove the entry or replace it with a current alternative.</li><li>Run <code>npm test</code> again after any data change.</li></ol>
+<p>Keep notes in a simple log. A spreadsheet is fine, but a Markdown note also works:</p>
+<div class="table-wrap"><table><thead><tr><th>Date</th><th>Entry</th><th>Result</th><th>Action</th></tr></thead><tbody><tr><td>2026-12-04</td><td>RedRover Relief</td><td>Site loads; program page current</td><td>No change</td></tr><tr><td>2026-12-04</td><td>Local pantry example</td><td>Phone disconnected</td><td>Find replacement</td></tr></tbody></table></div>
+<p>Do not record personal data, case numbers, or private contact information in the log. The directory is public.</p>
+<h2>How to add a resource</h2>
+<p>Open <code>docs/data/resources.json</code> and add an object to the <code>resources</code> array. Copy the shape of an existing entry and fill every field:</p>
+<ul><li><code>id</code>: a short lowercase slug, unique across the file.</li><li><code>name</code>: the public name of the organization or program.</li><li><code>category</code>: one of the category ids in the same file.</li><li><code>region</code>: the service area, such as &quot;United States&quot; or &quot;Indianapolis, Indiana.&quot;</li><li><code>website</code>: an <code>https://</code> link to the program page or main site.</li><li><code>services</code>: an array of plain-English services.</li><li><code>eligibility</code>: who can apply, with a reminder to confirm details.</li><li><code>application</code>: an ordered array of practical steps.</li><li><code>notes</code>: limits, caveats, or what the program does not do.</li><li><code>lastReviewed</code>: the date you checked it, in <code>YYYY-MM-DD</code> format.</li></ul>
+<p>Use a real organization and a real link. Do not invent a program, a phone number, or an eligibility rule. If you are unsure, leave the entry out and note the gap in <code>STATUS.md</code> rather than publishing a guess. The <a href="emergency-vet-bills.html">emergency guide</a> explains how owners use these fields, and the <a href="low-cost-clinics.html">clinic guide</a> shows the phone questions that make an entry useful.</p>
+<h2>How to add a guide</h2>
+<p>Add a Markdown file to <code>docs/guides/</code>, then add it to the guide manifest used by the build script. The build converts headings, paragraphs, lists, links, blockquotes, code fences, and simple tables into static HTML. Keep local links relative to the guide file. For example, link to another guide with <code>[clinic guide](low-cost-clinics.md)</code>; the build rewrites that to the generated <code>.html</code> page.</p>
+<p>Every guide should:</p>
+<ul><li>Start with one level-one heading.</li><li>Explain who the guide is for and what it does not do.</li><li>Include practical steps, not vague encouragement.</li><li>Avoid medical advice and tell readers to consult a veterinarian.</li><li>Link to at least two related guides or the data file.</li><li>End with a short related-guides section.</li></ul>
+<p>After adding a guide, run <code>npm run build</code> and <code>npm test</code>. The tests count the guides and words, so a thin page will fail the quality gate.</p>
+<h2>What to do when a link breaks</h2>
+<p>If an external site is down, first try the organization's main page or a search for the exact program name. If the program has moved, update the URL. If it has closed, replace it with a comparable program and note the change in <code>STATUS.md</code>. If you cannot find a replacement, remove the entry. A shorter, accurate directory is better than a long list of dead ends.</p>
+<p>If a local link breaks, the build or test will tell you which file is missing. Fix the path or regenerate the site. Do not edit generated HTML by hand; edit the Markdown or the build template and rebuild.</p>
+<h2>A realistic schedule</h2>
+<ul><li><strong>Every change:</strong> run <code>npm test</code>.</li><li><strong>Monthly:</strong> check five to ten entries, prioritizing emergency funds and local examples.</li><li><strong>Quarterly:</strong> run the online check and review every category for gaps.</li><li><strong>Before publishing:</strong> run the full offline test suite, the online check, and a manual spot-check of the top emergency entries.</li></ul>
+<p>The goal is not perfect freshness. The goal is that a worried owner can trust the next step. A dated entry with a clear &quot;confirm before applying&quot; note is more honest than a silent dead link.</p>
+<h2>Related guides</h2>
+<ul><li><a href="emergency-vet-bills.html">Emergency vet bills: a calm starting point</a></li><li><a href="low-cost-clinics.html">Finding a low-cost or nonprofit veterinary clinic</a></li><li><a href="pet-food-pantries.html">Pet food pantries and supply help</a></li><li><a href="spay-neuter-vaccines.html">Spay/neuter vouchers and vaccine events</a></li><li><a href="pet-records-checklist.html">Printable pet records checklist</a></li></ul>
+<p>The data file is <a href="../data/resources.json">docs/data/resources.json</a>. The build script is <code>scripts/build.mjs</code>, and the link checker is <code>scripts/verify-links.mjs</code>.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Free Pet Help Directory</strong> is a free, local-first project by Asdale Dynamics, LLC.</p>
+      <p>General information only, not veterinary or legal advice. Confirm every program detail before applying. <a href="../guides/link-verification.html">How links are checked</a>.</p>
+      <p class="fine-print">MIT licensed. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+    </div>
+  </footer>
+  <script src="../app.js"></script>
+</body>
+</html>

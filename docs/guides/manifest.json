@@ -1,0 +1,53 @@
+{
+  "guides": [
+    {
+      "slug": "emergency-vet-bills",
+      "title": "Emergency Vet Bills: A Calm, Step-by-Step Starting Point",
+      "description": "What to ask the clinic, how to build an application packet, and how to apply for charitable help without wasting a day.",
+      "file": "emergency-vet-bills.md",
+      "order": 1,
+      "tag": "Start here"
+    },
+    {
+      "slug": "low-cost-clinics",
+      "title": "Finding a Low-Cost or Nonprofit Veterinary Clinic",
+      "description": "How community clinics, shelter clinics, and veterinary schools work, with a phone script and a fair price comparison.",
+      "file": "low-cost-clinics.md",
+      "order": 2,
+      "tag": "Care"
+    },
+    {
+      "slug": "pet-food-pantries",
+      "title": "Pet Food Pantries and Supply Help",
+      "description": "How to find a pet food pantry, what to bring, how to stretch food, and what to do when the pantry is not enough.",
+      "file": "pet-food-pantries.md",
+      "order": 3,
+      "tag": "Food"
+    },
+    {
+      "slug": "spay-neuter-vaccines",
+      "title": "Spay/Neuter Vouchers and Low-Cost Vaccine Events",
+      "description": "How vouchers and pop-up clinics work, what to confirm before surgery, and how to prepare for the appointment.",
+      "file": "spay-neuter-vaccines.md",
+      "order": 4,
+      "tag": "Prevention"
+    },
+    {
+      "slug": "pet-records-checklist",
+      "title": "Printable Pet Records Checklist",
+      "description": "A fill-in checklist for pet basics, vaccines, medications, emergency contacts, paperwork, and a monthly budget.",
+      "file": "pet-records-checklist.md",
+      "order": 5,
+      "tag": "Printable",
+      "printable": true
+    },
+    {
+      "slug": "link-verification",
+      "title": "Link Verification Routine",
+      "description": "How to keep the directory accurate with offline tests, an optional online check, and a realistic monthly review schedule.",
+      "file": "link-verification.md",
+      "order": 6,
+      "tag": "For maintainers"
+    }
+  ]
+}

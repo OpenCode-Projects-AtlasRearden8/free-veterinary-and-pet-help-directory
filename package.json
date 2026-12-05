@@ -1,0 +1,17 @@
+{
+  "name": "free-pet-help-directory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A free, local-first directory and guide set for pet owners facing veterinary bills.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "verify:links": "node scripts/build.mjs && node scripts/verify-links.mjs",
+    "verify:links:online": "node scripts/build.mjs && node scripts/verify-links.mjs --online"
+  }
+}
